@@ -51,7 +51,7 @@ h2 {
 .banner {
     width: 100%;
     padding: 2rem 0;
-    background: black;
+    background: rgb(76, 92, 144);
     position: relative;
     color: white;
     font-family: 'Michroma' , sans-serif;
