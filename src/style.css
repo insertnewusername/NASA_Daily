@@ -136,15 +136,16 @@ h2 {
 }
 
 button {
-    background-color:#a5c9ff;
+    background-color:#a5c9ff5f;
     border-radius:16px;
     min-width:128px;
     min-height:32px;
     margin-left:30px;
     margin-right: 30px;
+    color:white;
 }
 
 button:hover {
-    background-color:#6b9ae1;
+    background-color:#6b9ae15b;
 }
  
