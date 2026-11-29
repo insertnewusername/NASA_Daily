@@ -2,7 +2,11 @@ body {
     margin: 0;
     padding: 2rem 0;
     min-height: 100vh;
-    background: rgb(35, 35, 95);
+    background-image:url("/background.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    
     position: relative;
     color: white;
     font-family: 'Michroma', sans-serif;
@@ -35,6 +39,11 @@ body::after {
     margin: 0 auto;
     padding: 0 1rem;
     text-align: center;
+}
+
+div {
+    text-align:center;
+    margin:20px;
 }
 
 #app img,
@@ -86,6 +95,10 @@ h2 {
     font-size: 2.5rem;
     text-transform: uppercase;
     color: white;
+}
+
+h2 {
+    text-align:center;
 }
 
 @media (max-width: 600px) {

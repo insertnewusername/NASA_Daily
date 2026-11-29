@@ -74,6 +74,13 @@ function loadApod(date = '') {
 
 
 
+        setInterval(function () {
+        document.querySelector("#timeElement").innerHTML = new Date().toLocaleString();
+        }, 1000);
+
+
+
+
 })
 .catch(err => {
     document.querySelector("#app").innerHTML = `<p>Error: ${err.message}</p>`;
