@@ -8,6 +8,27 @@ body {
     font-family: 'Michroma', sans-serif;
 }
 
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    width: 80px;
+    height: 100%;
+    background: rgba(90, 122, 169, 0.923);
+    z-index: -1;
+}
+
+body::before {
+    left:0;
+clip-path: polygon(32% 0, 21% 20%, 34% 43%, 20% 68%, 30% 83%, 20% 100%, 0 100%, 0% 43%, 0 0);
+
+}
+body::after {
+    right:0;
+    clip-path: polygon(68% 0, 79% 20%, 66% 43%, 80% 68%, 70% 83%, 80% 100%, 100% 100%, 100% 43%, 100% 0);
+}
+
 
 #app {
     max-width: 800px;
@@ -103,4 +124,7 @@ button {
     border-radius:16px;
     min-width:128px;
     min-height:32px;
+    margin-left:30px;
+    margin-right: 30px;
 }
+
