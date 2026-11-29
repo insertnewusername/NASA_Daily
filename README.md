@@ -2,6 +2,10 @@
 
 **This is my remade version of Nasa Daily!
 
+## Overview
+
+This website uses nasa's api keys to fetch stuff, including things from ages ago!
+
 ## Features added
 
 Here are what I changed:
@@ -25,6 +29,10 @@ Please note nasa servers are down as they are shutting down the apod thingy, so 
 ## How to view the website?
 
 Follow this [link](insertnewusername.github.io/NASA_Daily/)
+
+## AI declaration
+
+Since the NASA API keys are down and nasa servers are down, got AI to verify that my logic for random dates and current date buttons actually work
 
 ## Screenshots
 
