@@ -128,3 +128,7 @@ button {
     margin-right: 30px;
 }
 
+button:hover {
+    background-color:#6b9ae1;
+}
+ 
