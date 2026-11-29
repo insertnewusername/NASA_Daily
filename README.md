@@ -28,7 +28,7 @@ Please note nasa servers are down as they are shutting down the apod thingy, so 
 
 ## How to view the website?
 
-Follow this [link](insertnewusername.github.io/NASA_Daily/)
+Follow this [link](https://insertnewusername.github.io/NASA_Daily/)
 
 ## AI declaration
 
