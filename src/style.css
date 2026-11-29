@@ -10,6 +10,11 @@ body {
     position: relative;
     color: white;
     font-family: 'Michroma', sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
 }
 
 body::before,
@@ -39,12 +44,13 @@ body::after {
 #app {
     max-width: 800px;
     margin: 0 auto;
-    padding: 0 1rem;
+    padding: 4rem;
     text-align: center;
     background-color:#2e51865d;
     border-radius:16px;
     padding:16px;
     transition: transform 0.3s ease;
+
 }
 
 
@@ -159,3 +165,12 @@ button:hover {
     transform:translateY(-5px);
 }
  
+
+#important {
+    color:white;
+    margin:16px;
+    background-color:#2e51865d;
+    margin-top:auto;
+    margin-bottom:0;
+    box-sizing:border-box;
+}
