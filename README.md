@@ -1,14 +1,28 @@
 # NASA_Daily
 
-**Welcome to NASA Daily, your'e daily dose of NASA, it updates everyday with that days Astronomy Photo Of the Day (APOD).**
+**This is my remade version of Nasa Daily!
+
+## Features added
+
+Here are what I changed:
+
+New CSS layout <br>
+
+2 buttons for today and random <br>
+
+The side decoration thingies <br>
+
+And more that I can't think of!!!<br>
+
+## IMPORTANT!!!
+
+Please note nasa servers are down as they are shutting down the apod thingy, so if it doesn't work, check console. If it says 500 then it's kinda not my fault ykwim
 
 ## How to view the website?
 
-Follow this [link](https://gooderswills.github.io/NASA_Daily/)
+Follow this [link](insertnewusername.github.io/NASA_Daily/)
 
+## Screenshots
 
-**If you have an queries or issues contact me on slack (@Gooderswills) or feel free to report an issue on [github](https://github.com/Gooderswills/NASA_Daily/issues)**
+Here are some screenshots of my awesome remake
 
-## Thanks:
-
-**Thanks to the team at [stardance](https://stardance.space/go) for making this amazing tutorial for how to use apis that I have built this website on.**

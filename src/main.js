@@ -23,6 +23,7 @@ function loadApod(date = '') {
     .then(response => response.json())
 
 .then(data => {
+    console.log(data);
     let media;
     let downloadBtn = '';
 
