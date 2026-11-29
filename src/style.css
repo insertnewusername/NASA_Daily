@@ -97,3 +97,10 @@ h2 {
     background-color: white;
     transform: translate(-2px);
 }
+
+button {
+    background-color:#a5c9ff;
+    border-radius:16px;
+    min-width:128px;
+    min-height:32px;
+}
