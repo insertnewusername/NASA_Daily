@@ -12,6 +12,10 @@ New CSS layout <br>
 
 The side decoration thingies <br>
 
+Cool clock thing that tells the time <br>
+
+Nice background image <br>
+
 And more that I can't think of!!!<br>
 
 ## IMPORTANT!!!

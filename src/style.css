@@ -19,7 +19,7 @@ body::after {
     top: 0;
     width: 80px;
     height: 100%;
-    background: rgba(90, 122, 169, 0.923);
+    background: rgba(90, 122, 169, 0.364);
     z-index: -1;
 }
 
@@ -81,7 +81,7 @@ h2 {
 .banner {
     width: 100%;
     padding: 2rem 0;
-    background: rgb(76, 92, 144);
+    background: rgba(76, 92, 144, 0.463);
     position: relative;
     color: white;
     font-family: 'Michroma' , sans-serif;
