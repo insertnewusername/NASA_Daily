@@ -11,7 +11,6 @@ body {
     color: white;
     font-family: 'Michroma', sans-serif;
 
-    min-height:100vh;
 
     display:flex;
     flex-direction:column;
@@ -168,9 +167,9 @@ button:hover {
 
 #important {
     color:white;
-    margin:16px;
+    margin:10px;
     background-color:#2e51865d;
-    margin-top:auto;
+    margin-top:30px;
     margin-bottom:0;
     box-sizing:border-box;
 }
