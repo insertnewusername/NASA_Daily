@@ -173,3 +173,7 @@ button:hover {
     margin-bottom:0;
     box-sizing:border-box;
 }
+
+a {
+    color:white;
+}
