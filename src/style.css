@@ -39,6 +39,9 @@ body::after {
     margin: 0 auto;
     padding: 0 1rem;
     text-align: center;
+    background-color:#2e51865d;
+    border-radius:16px;
+    padding:16px;
 }
 
 div {

@@ -47,13 +47,15 @@ function loadApod(date = '') {
 
 
 
-
-
-    document.querySelector("#app").innerHTML = `
+    document.querySelector("#buttonHome").innerHTML = `\
+    
     <div class="buttonHome">
         <button id="today">Today</button>
         <button id="random">Random</button>
     </div>
+    `
+
+    document.querySelector("#app").innerHTML = `
     <h1>Today's APOD is:</h1>    
     <h2>${data.title}</h2>
     <p class="meta-info"><strong>Date:</strong> ${data.date} | <strong>Credit:</strong> ${copyright}</p>
