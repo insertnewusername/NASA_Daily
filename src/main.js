@@ -1,4 +1,4 @@
-const API_KEY = import.meta.env.VITE_NASA_API_KEY;
+const BASE_URL = "https://science.nasa.gov/wp-json/wp/v2/apod-basic";
 
 document.querySelector("#app").innerHTML = "<p>loading...</p>"
 
@@ -10,38 +10,57 @@ function randomDay() {
     return new Date(randomTime).toISOString().split('T')[0];
 }
 
+function toYYMMDD(dateStr) {
+    return dateStr.replaceAll("-", "").slice(2);
+}
+
+const timeEl = document.querySelector("#timeElement");
+if (timeEl) {
+    timeEl.textContent = new Date().toLocaleString();
+    setInterval(() => {
+        timeEl.textContent = new Date().toLocaleString();
+    }, 1000);
+}
 
 
 function loadApod(date = '') {
     document.querySelector("#app").innerHTML = "<p>loading...</p>";
 
-    const url = date 
-        ? `https://api.nasa.gov/planetary/apod?api_key=${API_KEY}&date=${date}`
-        : `https://api.nasa.gov/planetary/apod?api_key=${API_KEY}`;
+    const url = date ? `${BASE_URL}/${toYYMMDD(date)}` : BASE_URL;
 
     fetch(url)
-    .then(response => response.json())
-
-.then(data => {
+        .then((response) => {
+            if (!response.ok) {
+                throw new Error(`Request failed (${response.status})`);
+            }
+            return response.json();
+        })
+        .then((payload) => {
+            const data = Array.isArray(payload) ? payload[0] : payload;
+            if (!data) {
+                throw new Error("No APOD entry returned.");
+            }
     console.log(data);
-    let media;
+    let media = "";
     let downloadBtn = '';
 
-    const fullResUrl = data.hdurl || data.url;
+    const imageUrl = data.hdurl || data.url;
 
-    if (data.media_type === "image") {
-        media = `<img src="${data.url}" alt="${data.title}" />`;
-
+    if (data.media_type === "image" && imageUrl) {
+        media = `<img src="${imageUrl}" alt="${data.title}" />`;
         downloadBtn = `
-<a href="${fullResUrl}" target="_blank" rel="noopener noreferrer" class="download-btn">
+            <a href="${imageUrl}" target="_blank" rel="noopener noreferrer" class="download-btn">
                 View HD Image ↗
             </a>
         `;
-    } else {
-        media = `<video src="${data.url}"  controls></video>`
+    } else if (data.media_type === "video" && data.url) {
+        media = `<video src="${data.url}" controls></video>`;
+    } else if (data.url) {
+        media = `<iframe src="${data.url}" title="${data.title}" allowfullscreen></iframe>`;
     }
 
-    const copyright = data.copyright ? `@ ${data.copyright.trim()}`: 'Public Domain';
+    const creditText = data.copyright || data.credit;
+    const copyright = creditText ? `@ ${String(creditText).trim()}` : "Public Domain";
 
 
 
@@ -72,13 +91,6 @@ function loadApod(date = '') {
         const randomDate = randomDay();
         loadApod(randomDate);
     });
-
-
-
-
-        setInterval(function () {
-        document.querySelector("#timeElement").innerHTML = new Date().toLocaleString();
-        }, 1000);
 
 
 
