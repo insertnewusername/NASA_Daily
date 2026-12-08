@@ -10,7 +10,7 @@ function randomDay() {
     return new Date(randomTime).toISOString().split('T')[0];
 }
 
-function toYYMMDD(dateStr) {
+function whatTIme(dateStr) {
     return dateStr.replaceAll("-", "").slice(2);
 }
 
@@ -26,7 +26,7 @@ if (timeEl) {
 function loadApod(date = '') {
     document.querySelector("#app").innerHTML = "<p>loading...</p>";
 
-    const url = date ? `${BASE_URL}/${toYYMMDD(date)}` : BASE_URL;
+    const url = date ? `${BASE_URL}/${whatTIme(date)}` : BASE_URL;
 
     fetch(url)
         .then((response) => {
